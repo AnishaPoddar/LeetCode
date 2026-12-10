@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0502-ipo](https://github.com/AnishaPoddar/LeetCode/tree/master/0502-ipo) |
 | [0503-next-greater-element-ii](https://github.com/AnishaPoddar/LeetCode/tree/master/0503-next-greater-element-ii) |
 | [0518-coin-change-ii](https://github.com/AnishaPoddar/LeetCode/tree/master/0518-coin-change-ii) |
+| [0529-minesweeper](https://github.com/AnishaPoddar/LeetCode/tree/master/0529-minesweeper) |
 | [0540-single-element-in-a-sorted-array](https://github.com/AnishaPoddar/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0542-01-matrix](https://github.com/AnishaPoddar/LeetCode/tree/master/0542-01-matrix) |
 | [0561-array-partition](https://github.com/AnishaPoddar/LeetCode/tree/master/0561-array-partition) |
@@ -517,6 +518,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/AnishaPoddar/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0289-game-of-life](https://github.com/AnishaPoddar/LeetCode/tree/master/0289-game-of-life) |
 | [0463-island-perimeter](https://github.com/AnishaPoddar/LeetCode/tree/master/0463-island-perimeter) |
+| [0529-minesweeper](https://github.com/AnishaPoddar/LeetCode/tree/master/0529-minesweeper) |
 | [0542-01-matrix](https://github.com/AnishaPoddar/LeetCode/tree/master/0542-01-matrix) |
 | [0566-reshape-the-matrix](https://github.com/AnishaPoddar/LeetCode/tree/master/0566-reshape-the-matrix) |
 | [0695-max-area-of-island](https://github.com/AnishaPoddar/LeetCode/tree/master/0695-max-area-of-island) |
@@ -624,6 +626,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/AnishaPoddar/LeetCode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/AnishaPoddar/LeetCode/tree/master/0210-course-schedule-ii) |
 | [0463-island-perimeter](https://github.com/AnishaPoddar/LeetCode/tree/master/0463-island-perimeter) |
+| [0529-minesweeper](https://github.com/AnishaPoddar/LeetCode/tree/master/0529-minesweeper) |
 | [0547-number-of-provinces](https://github.com/AnishaPoddar/LeetCode/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/AnishaPoddar/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/AnishaPoddar/LeetCode/tree/master/0733-flood-fill) |
@@ -678,6 +681,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/AnishaPoddar/LeetCode/tree/master/0210-course-schedule-ii) |
 | [0322-coin-change](https://github.com/AnishaPoddar/LeetCode/tree/master/0322-coin-change) |
 | [0463-island-perimeter](https://github.com/AnishaPoddar/LeetCode/tree/master/0463-island-perimeter) |
+| [0529-minesweeper](https://github.com/AnishaPoddar/LeetCode/tree/master/0529-minesweeper) |
 | [0542-01-matrix](https://github.com/AnishaPoddar/LeetCode/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/AnishaPoddar/LeetCode/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/AnishaPoddar/LeetCode/tree/master/0695-max-area-of-island) |
