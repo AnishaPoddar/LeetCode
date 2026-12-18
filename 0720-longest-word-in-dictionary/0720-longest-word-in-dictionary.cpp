@@ -30,6 +30,7 @@ public:
                 return false;
             }
             node=node->links[word[i]-'a'];
+            if(node->flag==false) return false;
         }
         return (node->flag); 
     }
@@ -46,16 +47,7 @@ public:
         string ans="";
         for(int i=0; i< words.size();i++)
         {
-            bool isValid = true;
-            for(int j=0; j< words[i].size(); j++)
-            {
-                if(!obj.search(words[i].substr(0, j+1)))
-                {
-                    isValid = false;
-                    break;
-                }
-            }
-            if(isValid)
+            if(obj.search(words[i]))
             {
             if(words[i].length()> ans.length()) ans=words[i];
             if(words[i].length()==ans.length()&& ans> words[i]) ans=words[i];
