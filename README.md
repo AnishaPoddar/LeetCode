@@ -355,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0720-longest-word-in-dictionary](https://github.com/AnishaPoddar/LeetCode/tree/master/0720-longest-word-in-dictionary) |
 | [0740-delete-and-earn](https://github.com/AnishaPoddar/LeetCode/tree/master/0740-delete-and-earn) |
 | [0781-rabbits-in-forest](https://github.com/AnishaPoddar/LeetCode/tree/master/0781-rabbits-in-forest) |
+| [0791-custom-sort-string](https://github.com/AnishaPoddar/LeetCode/tree/master/0791-custom-sort-string) |
 | [0904-fruit-into-baskets](https://github.com/AnishaPoddar/LeetCode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/AnishaPoddar/LeetCode/tree/master/0930-binary-subarrays-with-sum) |
 | [1048-longest-string-chain](https://github.com/AnishaPoddar/LeetCode/tree/master/1048-longest-string-chain) |
@@ -398,6 +399,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/AnishaPoddar/LeetCode/tree/master/0561-array-partition) |
 | [0646-maximum-length-of-pair-chain](https://github.com/AnishaPoddar/LeetCode/tree/master/0646-maximum-length-of-pair-chain) |
 | [0720-longest-word-in-dictionary](https://github.com/AnishaPoddar/LeetCode/tree/master/0720-longest-word-in-dictionary) |
+| [0791-custom-sort-string](https://github.com/AnishaPoddar/LeetCode/tree/master/0791-custom-sort-string) |
 | [0881-boats-to-save-people](https://github.com/AnishaPoddar/LeetCode/tree/master/0881-boats-to-save-people) |
 | [0912-sort-an-array](https://github.com/AnishaPoddar/LeetCode/tree/master/0912-sort-an-array) |
 | [0948-bag-of-tokens](https://github.com/AnishaPoddar/LeetCode/tree/master/0948-bag-of-tokens) |
@@ -491,6 +493,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0583-delete-operation-for-two-strings](https://github.com/AnishaPoddar/LeetCode/tree/master/0583-delete-operation-for-two-strings) |
 | [0648-replace-words](https://github.com/AnishaPoddar/LeetCode/tree/master/0648-replace-words) |
 | [0720-longest-word-in-dictionary](https://github.com/AnishaPoddar/LeetCode/tree/master/0720-longest-word-in-dictionary) |
+| [0791-custom-sort-string](https://github.com/AnishaPoddar/LeetCode/tree/master/0791-custom-sort-string) |
 | [0796-rotate-string](https://github.com/AnishaPoddar/LeetCode/tree/master/0796-rotate-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/AnishaPoddar/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0984-string-without-aaa-or-bbb](https://github.com/AnishaPoddar/LeetCode/tree/master/0984-string-without-aaa-or-bbb) |
